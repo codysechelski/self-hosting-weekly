@@ -30,6 +30,7 @@ Totally optional. Reports stay free for everyone, and supporting never affects w
 
 ## Editions
 
+- [2026-12-11 — Edition #16](./reports/2026-12-11.md)
 - [2026-12-04 — Edition #15](./reports/2026-12-04.md)
 - [2026-11-27 — Edition #14](./reports/2026-11-27.md)
 - [2026-11-20 — Edition #13](./reports/2026-11-20.md)
